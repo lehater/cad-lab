@@ -1,0 +1,16 @@
+# FreeCAD backups and temporary files
+*.FCStd1
+*.FCStd2
+*.FCBak
+*.fcstd1
+*.fcstd2
+*~
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+# Local-only inputs and scratch outputs; never publish private data
+local/
+scratch/
